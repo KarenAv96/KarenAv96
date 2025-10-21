@@ -4,10 +4,7 @@
 **KarenAv96/KarenAv96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 <!-- Banner -->
-<p align="center">
-  <img src="https://avatars.githubusercontent.com/u/202712224?v=4" alt="Banner" style="border-radius:50%; width:400px; height:400px; object-fit:cover;">
-</p>
-</p>
+
 <h1 align="center">Hola 👋, soy Ana Karen Ávila</h1>
 <h3 align="center">Apasionada por la tecnología y en transición hacia el Data Analytics</h3>
 
